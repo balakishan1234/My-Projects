@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Abhishek\\source\\repos\\LoginDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FCB11F-915C-4CC0-842A-E2637740BE55}|LoginDemo\\LoginDemo.csproj|c:\\users\\abhishek\\source\\repos\\logindemo\\logindemo\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7FCB11F-915C-4CC0-842A-E2637740BE55}|LoginDemo\\LoginDemo.csproj|solutionrelative:logindemo\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FCB11F-915C-4CC0-842A-E2637740BE55}|LoginDemo\\LoginDemo.csproj|c:\\users\\abhishek\\source\\repos\\logindemo\\logindemo\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7FCB11F-915C-4CC0-842A-E2637740BE55}|LoginDemo\\LoginDemo.csproj|solutionrelative:logindemo\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Abhishek\\source\\repos\\LoginDemo\\LoginDemo\\Pages\\login.cshtml.cs",
+              "RelativeDocumentMoniker": "LoginDemo\\Pages\\login.cshtml.cs",
+              "ToolTip": "C:\\Users\\Abhishek\\source\\repos\\LoginDemo\\LoginDemo\\Pages\\login.cshtml.cs",
+              "RelativeToolTip": "LoginDemo\\Pages\\login.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T05:49:35.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Abhishek\\source\\repos\\LoginDemo\\LoginDemo\\Pages\\login.cshtml",
+              "RelativeDocumentMoniker": "LoginDemo\\Pages\\login.cshtml",
+              "ToolTip": "C:\\Users\\Abhishek\\source\\repos\\LoginDemo\\LoginDemo\\Pages\\login.cshtml",
+              "RelativeToolTip": "LoginDemo\\Pages\\login.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-24T05:48:41.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

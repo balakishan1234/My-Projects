@@ -1,0 +1,7 @@
+C:\Users\Abhishek\source\repos\LoginDemo\LoginDemo\obj\Release\net8.0\PubTmp\Out\LoginDemo.exe
+C:\Users\Abhishek\source\repos\LoginDemo\LoginDemo\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\Abhishek\source\repos\LoginDemo\LoginDemo\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\Abhishek\source\repos\LoginDemo\LoginDemo\obj\Release\net8.0\PubTmp\Out\LoginDemo.dll
+C:\Users\Abhishek\source\repos\LoginDemo\LoginDemo\obj\Release\net8.0\PubTmp\Out\LoginDemo.deps.json
+C:\Users\Abhishek\source\repos\LoginDemo\LoginDemo\obj\Release\net8.0\PubTmp\Out\LoginDemo.runtimeconfig.json
+C:\Users\Abhishek\source\repos\LoginDemo\LoginDemo\obj\Release\net8.0\PubTmp\Out\LoginDemo.pdb
